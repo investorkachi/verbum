@@ -1,0 +1,33 @@
+body{
+    background-image: url(verbum.jpg);
+    align-items: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+span{
+    color: red;
+}
+h1{
+    color: white;
+
+}
+p{
+    color: wheat;
+    font-style: italic;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: x-large;
+    font-weight: bolder;
+}
+button{
+    background-color: blue;
+    color: white;
+    height: 40px;
+    width: 80px;
+    border-radius: 10px;
+}
+div{
+    text-align: center;
+    margin-top: 250px;
+    line-height: 1px;
+}
